@@ -1,0 +1,5 @@
+|**Sr.no**| **Contents**                             |
+|:--------|:-----------------------------------------------|
+1|[Windows Installation](https://github.com/mbits-mirafra/verilator/wiki/Verilator-Windows-Installation-Procedure)| 
+2|[Windows Subsystem For Linux](https://github.com/mbits-mirafra/verilator/wiki/Installing-Verilator-via-WSL)|
+3|[Linux(fedora) Installation](https://github.com/mbits-mirafra/verilator/wiki/Verilator-Fedora-Installation-Procedure:)| 
